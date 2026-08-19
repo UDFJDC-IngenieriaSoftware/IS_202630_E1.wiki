@@ -33,13 +33,14 @@ La aplicación será desarrollada inicialmente como una aplicación web, con una
 
 ## La presentación responde a las siguientes preguntas:
 
-¿Cuál es el problema que se quiere resolver?
-¿Cuáles son las propuestas similares que existen en el mercado?
-¿Qué les falta a esas propuestas para ser ideales?
-¿Cuál es la idea que se propone?
-¿Cuál es el valor agregado con respecto a otras propuestas?
-¿Cuál es el público objetivo de la aplicación?
-Propuesta de valor
+* ¿Cuál es el problema que se quiere resolver?
+* ¿Cuáles son las propuestas similares que existen en el mercado?
+* ¿Qué les falta a esas propuestas para ser ideales?
+* ¿Cuál es la idea que se propone?
+* ¿Cuál es el valor agregado con respecto a otras propuestas?
+* ¿Cuál es el público objetivo de la aplicación?
+
+## Propuesta de valor
 
 “No solo te recomendamos qué leer; te ayudamos a encontrar con quién leerlo.”
 
