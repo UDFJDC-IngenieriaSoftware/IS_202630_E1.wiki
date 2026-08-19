@@ -28,6 +28,7 @@ El trabajador conecta, con consentimiento revocable, su actividad en distintas a
 - Diseñado para el marco legal colombiano, a diferencia de KAAM.
 - Funciona en ambos escenarios regulatorios.
 - Puente a inclusión financiera; neutral entre plataformas; historial auditable.
+
 ## Público objetivo
  
 **Primario:** repartidores/conductores en Colombia, especialmente multi-homing.
