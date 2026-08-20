@@ -10,6 +10,9 @@
 5. Responsabilidad compartida: Si alguien detecta un error o deuda técnica que no le corresponde arreglar directamente, lo reporta al equipo en lugar de ignorarlo.
 6. Testing: Ninguna funcionalidad se da por terminada ni se integra a la rama principal sin las siguientes pruebas mínimas (Pruebas unitarias, Pruebas de integración, Pruebas de humo, Pruebas de regresión).
 
+
+[Video Propuesta](https://youtu.be/OEumehgv8_g)
+
 | Apellido | Nombre | Usuario UD | Usuario Github |
 |---|---|---|---|
 | Rey | Ducuara | nireyd@udistrital.edu.co | NicolasDucuara |
